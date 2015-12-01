@@ -4,7 +4,7 @@
 For moving the penguins we have 6 functions called MovePengA, where A is NE, E, SE, SW, W, NW (NE = North East). With the functions the player/playing algorithm can move one penguin **x** hexagons. 
 
 ##Parameters
-Movement functions have parameters ID, Spaces, NumOfRows, NumOfCols, FishArray[NumOfRows][NumOfCols], AllPengs, PengArray[AllPengs][3]. For creating a playing algorithm most important parameters are ID and Spaces. ID means the ID of the penguin we want to move and Spaces how many tiles we want to move.
+Movement functions have parameters ID, Spaces, NumOfRows, NumOfCols, FishArray[NumOfRows][NumOfCols], AllPengs, PengArray[AllPengs][3]. For creating a playing algorithm most important parameters are ID and Spaces. ID means the ID of the penguin we want to move and Spaces how many tiles we want to move. Exaple function call:
 
     MovePengSE(1, 1, NumberOfRows, NumberOfColumns, FishArray, AllPengs, PengArray);
 
