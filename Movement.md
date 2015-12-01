@@ -14,5 +14,5 @@ Movement functions have parameters ID, Spaces, NumOfRows, NumOfCols, FishArray[N
 3. After moving the initial tile is reverted to zero.
 
 ##Needed Features
--Feedback for the player/playing algorithm if the isn't allowed.
--Score keeping.
+1. Feedback for the player/playing algorithm if the isn't allowed.
+2. Score keeping.
