@@ -14,7 +14,7 @@ Those are called features...
 ###Prepare instruction for compilation and usage
 ###Prepare makefile (?)
 ###Prepare function for arranging the board in random manner
-Prototype exists in the code, probably should be improved so that we always have enough starting points (1 fish floats) for penguins. Contributors: Michał B.
+Works. Contributors: Michał B.
 ###Prepare template code for player (to facilitate other their work) 
 
 ##The End
