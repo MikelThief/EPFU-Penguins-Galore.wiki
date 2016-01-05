@@ -11,6 +11,7 @@ Work in progress, checking works but we need to figure out how to communicate wi
 ###Function to perform the move that player wants to take
 These work, feedback for the playing algorithm needs to be implemented. Contributors: Teemu.
 ###Code initiating the game, e.g. ask the user or read from the file starting parameters (size of the board, maybe the board)
+Basic menu works for random board (user chooses the size of the board and number of penguins), also possible to load a board to start the game or a saved game state (game will jump straight to playing phase). Contributors: Katja, Michał B, Teemu.
 ###Perform extensive testing of given functionalities
 Those are called features...
 ###Prepare instruction for compilation and usage
