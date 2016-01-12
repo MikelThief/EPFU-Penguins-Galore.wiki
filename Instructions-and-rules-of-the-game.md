@@ -32,6 +32,8 @@ To use the main menu, press one of listed numbers on the keybord and press Enter
 
 ### **Starting the game**
 
+**Choosing an algorithm**
+
 After pressing 1, you can see the instruction:
 
 ![Instruction](http://i.imgur.com/WV6W8Hg.png)
@@ -45,3 +47,41 @@ Here you can choose the moving algorithm for the first player making the choice 
 After choosing the first player's algorithm, you can do the same for the second player as well:
 
 ![algorithm2](http://i.imgur.com/fsxxRdL.png)
+
+**Setting the board**
+
+You can choose from two options of setting the game board:
+
+![gameboard1](http://i.imgur.com/8DhQrop.png)
+
+**Generating your own board**
+
+After choosing 1, you have to enter the number of rows and columns (it determines how big will the board be):
+
+![board](http://i.imgur.com/BxpUdK5.png)
+
+In our example, we created board 10 (rows) x 10 (columns).
+
+Next, we have to type the name of our board:
+
+![board2](http://i.imgur.com/8yUcqe0.png)
+
+In our example, we chose _board_.
+
+**Reading the board**
+
+When we want to load our board from the file, all we have to do is typing the name of the board in menu:
+
+![board3](http://i.imgur.com/GJCDxbQ.png)
+
+In our example, we loaded previously created board. 
+
+Loading the board is a convenient option of resuming the game if we were not able to complete the round before exiting the application.
+
+**Final settings**
+
+After we chose an algorithm and size of a board, saved or loaded it, we still have one more setting to complete the process of personalizing our game. We have to decide how many penguins we want to give for every player:
+
+![peng](http://i.imgur.com/8buGoFD.png) 
+
+In our example, we assigned 2 penguins for two players, which give us 4 penguins on board in total.
