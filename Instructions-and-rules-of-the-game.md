@@ -30,7 +30,7 @@ You can choose one of the following options:
 
 To use the main menu, press one of listed numbers on the keybord and press Enter.
 
-### **Starting the game**
+## **Basic settings**
 
 **Choosing an algorithm**
 
@@ -84,4 +84,42 @@ After we chose an algorithm and size of a board, saved or loaded it, we still ha
 
 ![peng](http://i.imgur.com/8buGoFD.png) 
 
-In our example, we assigned 2 penguins for two players, which give us 4 penguins on board in total.
+In our example, we assigned 2 penguins for two players which give us 4 penguins on board in total.
+
+## **Starting the game**
+
+After personalizing our game, the main board of the game appears on a screen regardless of chosen algorithm:
+
+![board1](http://i.imgur.com/SSzr2O3.png)
+
+### **Manual Overdrive**
+
+**Placing the penguin**
+
+In this mode we have to move our penguins manually. The first step is choosing the starting point for each penguin:
+
+![peng1](http://i.imgur.com/ElDLite.png)
+
+After the placement, we can see some changes on a board:
+
+![board3](http://i.imgur.com/0rSoUpY.png)
+
+Penguins are differentiated by colors - _**yellow**_ for **Player 1**, _**red**_ for **Player 2.**
+
+Below the game board application shows the table; it represent scores for every player (already totted up) and coordinates of each penguin on a map in the following pattern: **[row, column]**.
+
+**Moving the penguin**
+
+Let's begin the game! The first thing we have to do is choosing our penguin, for example the 1-st:
+
+![peng2](http://i.imgur.com/PkdqUdW.png)
+
+Then, number of spaces and in which direction we want to move:
+
+![peng3](http://i.imgur.com/IEv2aQn.png)
+
+Here, we will move our penguin 2 spaces to the North.
+
+
+
+
