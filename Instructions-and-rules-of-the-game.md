@@ -1,6 +1,6 @@
 # **Introdution**
 
-The main plot of the game consists of penguins which hunt for fishes. The whole game is played on hexagonal map. Every field represents an ice floe and on each floe penguin finds various number of fishes - from 1 to 3. In our implementation of the game, we can choose two players with infinite number of penguins for each.
+The main plot of the game consists of penguins which hunt for fishes. The whole game is being played on hexagonal map. Every field represents an ice floe and on each floe penguin finds various number of fishes - from 1 to 3. In our implementation of the game, we can choose two players with infinite number of penguins for each.
 
 #  **Rules**
 
@@ -12,7 +12,7 @@ There are no additional restrictions on penguins movement. Penguin is able to mo
 
 **The map**
 
-Player starts with map filled by fishes, then every penguin is placed on one of the ice floes (this can be done manually or by an algorithm, for more see section _**Instructions**_). After the movement of the penguin, an ice floe previously occupied by him dissappears and is not longer avalaible. The game ends for each penguin when he is unable to make a move. The whole game ends when any of the penguins cannot move.
+Player starts with map filled by fishes, then every penguin is placed on one of the ice floes (this is done by the chosen algorithm, for more informations see section _**Instructions**_). After the movement of the penguin, an ice floe previously occupied by him dissappears and is not longer avalaible. The game ends for each penguin when he is unable to make a move. The whole game ends when any of the penguins cannot move.
 
 # Instructions
 
@@ -56,11 +56,11 @@ You can choose from two options of setting the game board:
 
 **Generating your own board**
 
-After choosing 1, you have to enter the number of rows and columns (it determines how big will the board be):
+After choosing 1, you have to enter the number of rows and columns (it determines how big will be the board):
 
 ![board](http://i.imgur.com/BxpUdK5.png)
 
-In our example, we created board 10 (rows) x 10 (columns).
+In our example, we created 10 (rows) x 10 (columns) board.
 
 Next, we have to type the name of our board:
 
@@ -70,7 +70,7 @@ In our example, we chose _board_.
 
 **Reading the board**
 
-When we want to load our board from the file, all we have to do is typing the name of the board in menu:
+When we want to load our board from the file, all we have to do is to type the name of the board in menu:
 
 ![board3](http://i.imgur.com/GJCDxbQ.png)
 
@@ -92,34 +92,33 @@ After personalizing our game, the main board of the game appears on a screen reg
 
 ![board1](http://i.imgur.com/SSzr2O3.png)
 
-### **Manual Overdrive**
+### **Dummy**
 
-**Placing the penguin**
+**Quick overview**
 
-In this mode we have to move our penguins manually. The first step is choosing the starting point for each penguin:
+The first step for this algorithm is to find the floe where we can place penguin. The floe is chosen by the iteration and penguin is placed on the first floe which is free and has 1 fish on it. 
 
-![peng1](http://i.imgur.com/ElDLite.png)
+Next, the algorithm is searching for the first free floe and moves selected penguin here (it doesn't look for the maximum value):
 
-After the placement, we can see some changes on a board:
+![peng1](http://i.imgur.com/QaOLD9i.png)
 
-![board3](http://i.imgur.com/0rSoUpY.png)
 
 Penguins are differentiated by colors - _**yellow**_ for **Player 1**, _**red**_ for **Player 2.**
 
 Below the game board application shows the table; it represent scores for every player (already totted up) and coordinates of each penguin on a map in the following pattern: **[row, column]**.
 
-**Moving the penguin**
 
-Let's begin the game! The first thing we have to do is choosing our penguin, for example the 1-st:
+### **Center**
 
-![peng2](http://i.imgur.com/PkdqUdW.png)
+**Quick overview**
 
-Then, number of spaces and in which direction we want to move:
+This algorithm places all penguins in the center of the map:
 
-![peng3](http://i.imgur.com/IEv2aQn.png)
+![center](http://i.imgur.com/18RB7Pl.png)
 
-Here, we will move our penguin 2 spaces to the North.
+Next, the way of moving penguins is the same like in Dummy algorithm: application just looks for the first free floe and moves player's penguin to it.
 
+### **Your own algorithm**
 
-
+Did you like this wiki? Encouraged to write your own algorithm, you think that with using your idea penguins can move much more efficiently? If so, don't wait, write your own code and play with us!
 
